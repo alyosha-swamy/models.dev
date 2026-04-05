@@ -1,0 +1,22 @@
+name = "Trinity Mini"
+family = "trinity-mini"
+release_date = "2025-10"
+last_updated = "2025-10"
+attachment = false
+reasoning = true
+temperature = true
+tool_call = true
+open_weights = true
+knowledge = "2024-12"
+
+[cost]
+input = 0.045
+output = 0.15
+
+[limit]
+context = 128_000
+output = 16_384
+
+[modalities]
+input = ["text"]
+output = ["text"]

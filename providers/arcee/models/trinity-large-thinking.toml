@@ -1,0 +1,22 @@
+name = "Trinity Large Thinking"
+family = "trinity"
+release_date = "2026-04"
+last_updated = "2026-04"
+attachment = false
+reasoning = true
+temperature = true
+tool_call = true
+open_weights = true
+knowledge = "2024-12"
+
+[cost]
+input = 0.25
+output = 0.90
+
+[limit]
+context = 512_000
+output = 32_768
+
+[modalities]
+input = ["text"]
+output = ["text"]
